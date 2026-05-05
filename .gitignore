@@ -1,0 +1,31 @@
+# Ambientes e dependências
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Variáveis de ambiente e segredos
+.env
+.env.local
+*.key
+*.pem
+
+# Logs e arquivos temporários
+*.log
+logs/
+tmp/
+temp/
+
+# Builds
+build/
+dist/
+*.spec
+
+# Sistema/Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
